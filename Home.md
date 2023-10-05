@@ -1,1 +1,26 @@
-dsf
+# Welcome to the tyua_mqtt.net wiki!
+## Why does this project exists
+First the project exists as a quick fun project to develop a blazor serverside application with some real case in the background.
+
+Secondly I have a couple of devices (primarily power socket switches), I needed to get integrated to my IP-Symcon Home Automation environment. 
+
+The existing solutions did not provide the functions, I was looking for. I found those existing solutions not intuitive to me. 
+
+MQTT is my IOT interface of choice.
+
+## What this project is for
+* easy to use and intuitive UI for setup and monitoring
+* polling device information, locally in the LAN which are supported by localTuya library
+* support battery sensors (and also all others) by reading TUYA cloud API
+* publish device data points to a MQTT broker (server)
+* subscribe to MQTT datapoints to set corresponding device data (as switch state)
+* suport 0A / 0D devices [(explaination)](github.com/codetheweb/tuyapi)
+
+
+## What this project is not for
+* we cannot totally elliminate the TUYA cloud
+* we cannot change the device firmware
+* guarantee all TUYA devices can be used
+* provide processing of values as scaling or translating this to a real measured value with unit
+* provide a platform for sensors or switches which require some immediate access (currently the sensors are just polled frequently)
+* I have not tried any zigbee or IR devices which require a Tuya-gateway 
