@@ -9,6 +9,7 @@ The existing solutions did not provide the functions, I was looking for. I found
 MQTT is my IOT interface of choice.
 
 ## What this project is for
+* it's designed as a docker environment for linux (support amd64, arm64, arm/v6, arm/v7)
 * easy to use and intuitive UI for setup and monitoring
 * polling device information, locally in the LAN which are supported by localTuya library
 * support battery sensors (and also all others) by reading TUYA cloud API
@@ -18,6 +19,7 @@ MQTT is my IOT interface of choice.
 
 
 ## What this project is not for
+* currently the service is not designed stand-alone (bit it's not impossible and just shall need some documentation)
 * we cannot totally elliminate the TUYA cloud
 * we cannot change the device firmware
 * guarantee all TUYA devices can be used
