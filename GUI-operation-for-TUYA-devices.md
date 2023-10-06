@@ -60,4 +60,6 @@ The data is saved in the docker container as /app/DataDir/MQTTsettings.json
 ## Connected Devices  
 <img src="https://github.com/volker76/tuya_mqtt.net/blob/master/doc/wiki/tuya3.png" width=70%/>
 
-Lists the currently monitored devices. 
+Lists the currently monitored devices. Expand the list to see the current data items for this device.
+
+In case there is no expansion possible, there seems to be a connection problem and the device cannot be read. In this case, click the  "change device settings" button and try the **'Test connection'** in the **'Add/Change Connected Device'** section.
