@@ -29,5 +29,6 @@ MQTT is my IOT interface of choice.
 * I have not tried any zigbee or IR devices which require a Tuya-gateway 
 
 ## you like to contribute
-Any help and contribution is more than welcome..
-use [Discussion](https://github.com/volker76/tuya_mqtt.net/discussions) or [Issues](https://github.com/volker76/tuya_mqtt.net/issues) to provide feedback.
+**Any help and contribution is more than welcome..**
+
+Use [Discussion](https://github.com/volker76/tuya_mqtt.net/discussions) or [Issues](https://github.com/volker76/tuya_mqtt.net/issues) to provide feedback.
