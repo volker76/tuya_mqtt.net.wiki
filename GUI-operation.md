@@ -54,3 +54,10 @@ The data is saved in the docker container as /app/DataDir/MQTTsettings.json
 
 ## TUYA Devices
 [continue here](https://github.com/volker76/tuya_mqtt.net/wiki/GUI-operation-for-new-TUYA-devices)
+
+## Log
+see the service activities and error messages in this window.
+
+<img src="https://github.com/volker76/tuya_mqtt.net/blob/master/doc/wiki/log.png" width=50%/>
+
+Click on the 'floppy disk' icon to download the current log. The download log will contain more error descriptions and data to identify the problem.  
