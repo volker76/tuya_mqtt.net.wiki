@@ -50,3 +50,6 @@ The data is saved in the docker container as /app/DataDir/MQTTsettings.json
 
 * a green connection status verifies an established link to the MQTT server
 * the **Broker:** item is the data subscribed to the item **_$SYS/broker/version_** 
+
+## TUYA Devices
+[continue here](https://github.com/volker76/tuya_mqtt.net/wiki/GUI-operation-for-new-TUYA-devices)
