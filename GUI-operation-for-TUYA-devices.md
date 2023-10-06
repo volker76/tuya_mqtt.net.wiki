@@ -16,7 +16,7 @@ The **'Scanned Network Devices'** lists all devices, actively broadcasting in th
   * for the LocalKey see [FAQ](https://github.com/volker76/tuya_mqtt.net/wiki/FAQ#how-to-get-the-localkey-for-a-device)
 * specify the Polling Intervall,how often den DPs from the device shall be read and puiblished to the MQTT broker
 
-### Name
+#### Name
 Specify a clear text name in the MQTT publish, otherwise the device ID is used.
 
 #### Protocol Version
@@ -26,14 +26,20 @@ The settings shall be set to V3.3 for most of the devices
 read also [here](https://github.com/codetheweb/tuyapi/issues/389#issuecomment-760803032)
 There exists different versions of devices, most of the devices (traditional?) shall be type 0A. If the device test says error "json data unvalid", most likely this is a 0D device.
 
-Unfortunately for this devices the DP (datapoints need to be specified manually). The DP 1 is a mandatory for all devices.
+Unfortunately for this devices the DP (datapoints) need to be specified manually in the DP list. The DP 1 is a mandatory for all devices.
 
 #### Identify DPs (needed for 0D devices)
 This functions reads all available DPs from the device. If a cloud access is configured, the data is read from the TUYA API.
 
 This function also can be used to reduce the DP items, read from the device. It would act as a filter, e.g. only read DP=1 for a switch if the power consumptions are not needed to be published. The list can be separated by "," ":" ";" or <space>
 
+An empty list means all DPs are to be read. (except for 0D devices)
+
 ### Cloud mode
 <img src="https://github.com/volker76/tuya_mqtt.net/blob/master/doc/wiki/cloudMode.png" width=200/>
 
-this requires the Cloud Api credentials filled in
+* this option requires the Cloud Api credentials filled in and be valided
+
+With the Cloud mode, the DP are read through the cloud API. This is can be useful if the LocalTuya may not supoort the device.
+For example, battery driven sensors do not open a local port and could not be read through the localTuya implementation.
+
