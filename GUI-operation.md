@@ -19,7 +19,8 @@
 * "Test Connection" to verify MQTT settings to be correct 
 
 ### Save settings 
-<img src="https://github.com/volker76/tuya_mqtt.net/blob/master/doc/wiki/save.png" width=50%/>
+click th button
+<img src="https://github.com/volker76/tuya_mqtt.net/blob/master/doc/wiki/save.png" width=100/>
 
 The data is saved in the docker container as /app/DataDir/MQTTsettings.json
 ```yaml
