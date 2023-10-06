@@ -1,1 +1,44 @@
-- to be added
+### open the browser to get the main page
+
+<img src="https://github.com/volker76/tuya_mqtt.net/blob/master/doc/wiki/start.png" width=50%/>
+
+### use the menu to the left to start with the settings
+
+<img src="https://github.com/volker76/tuya_mqtt.net/blob/master/doc/wiki/settings.png" width=70%/>
+
+### Tuya settings (optionally)
+* enter the cloud credentials to allow the service to read device data from the cloud API
+* select the region where the devices are registered
+* test "Try Connect" to verify the proper settings
+
+### MQTT settings
+* enter **FQDN or IP**, **port** (default is 1883)
+* enable **TLS** switch if the MQTT broker require a secured connection
+* enable **Authentication** if needed, enter username and password
+* use a **topic name** to get all the device information published in a sub folder 
+* "Test Connection" to verify MQTT settings to be correct 
+
+### Save settings 
+<img src="https://github.com/volker76/tuya_mqtt.net/blob/master/doc/wiki/save.png" width=50%/>
+
+The data is saved in the docker container as /app/DataDir/MQTTsettings.json
+```yaml
+{
+  "MQTT": {
+    "MqttHost": "192.168.3.24",
+    "MqttPort": 1883,
+    "MqttAuthentication": true,
+    "MqttUser": "ipsymcon",
+    "MqttPassword": "*******",
+    "MqttTopic": "tuya",
+    "MqttV5": false,
+    "MqttTls": false,
+    "MqttNoFragmentation": false
+  },
+  "TuyaAPI": {
+    "TuyaAPIAccessID": "###########",
+    "TuyaAPISecret": "###########",
+    "TuyaAPIRegion": 3
+  }
+}
+``` 
