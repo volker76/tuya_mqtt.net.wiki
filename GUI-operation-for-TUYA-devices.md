@@ -35,6 +35,10 @@ This function also can be used to reduce the DP items, read from the device. It 
 
 An empty list means all DPs are to be read. (except for 0D devices)
 
+#### Get From Tuya API
+
+Use the cloud API to determine this item value. 
+
 ### Cloud mode
 <img src="https://github.com/volker76/tuya_mqtt.net/blob/master/doc/wiki/cloudMode.png" width=200/>
 
@@ -43,3 +47,17 @@ An empty list means all DPs are to be read. (except for 0D devices)
 With the Cloud mode, the DP are read through the cloud API. This is can be useful if the LocalTuya may not supoort the device.
 For example, battery driven sensors do not open a local port and could not be read through the localTuya implementation.
 
+<img src="https://github.com/volker76/tuya_mqtt.net/blob/master/doc/wiki/cloudModeAdd.png" width=70%/>
+
+In this mode, the local device IP, LocalKey, ProtocolVersion and Device-Type are not needed. Those fields are grayed out.
+
+### Save settings 
+click the button
+<img src="https://github.com/volker76/tuya_mqtt.net/blob/master/doc/wiki/save.png" width=100/>
+
+The data is saved in the docker container as /app/DataDir/MQTTsettings.json
+
+## Connected Devices  
+<img src="https://github.com/volker76/tuya_mqtt.net/blob/master/doc/wiki/tuya3.png" width=70%/>
+
+Lists the currently monitored devices. 
