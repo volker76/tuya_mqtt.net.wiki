@@ -15,7 +15,7 @@ MQTT is my IOT interface of choice.
 * support battery sensors (and also all others) by reading TUYA cloud API
 * publish device data points to a MQTT broker (server)
 * subscribe to MQTT datapoints to set corresponding device data (as switch state)
-* suport 0A / 0D devices [(explaination)](github.com/codetheweb/tuyapi)
+* suport 0A / 0D devices [(explaination)](https://github.com/codetheweb/tuyapi)
 
 
 ## What this project is not for
