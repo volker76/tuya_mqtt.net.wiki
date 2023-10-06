@@ -20,9 +20,14 @@ MQTT is my IOT interface of choice.
 
 ## What this project is not for
 * currently the service is not designed stand-alone (bit it's not impossible and just shall need some documentation)
-* we cannot totally elliminate the TUYA cloud
+* we cannot totally elliminate the TUYA cloud, the localKey must be read from the cloud API or determined otherwise
 * we cannot change the device firmware
 * guarantee all TUYA devices can be used
+* use this in a public network environment as there is no access protection implemented
 * provide processing of values as scaling or translating this to a real measured value with unit
 * provide a platform for sensors or switches which require some immediate access (currently the sensors are just polled frequently)
 * I have not tried any zigbee or IR devices which require a Tuya-gateway 
+
+## you like to contribute
+Any help and contribution is more than welcome..
+use [Discussion](https://github.com/volker76/tuya_mqtt.net/discussions) or [Issues](https://github.com/volker76/tuya_mqtt.net/issues) to provide feedback.
