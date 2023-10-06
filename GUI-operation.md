@@ -1,8 +1,8 @@
-### open the browser to get the main page
+## Main page
 
 <img src="https://github.com/volker76/tuya_mqtt.net/blob/master/doc/wiki/start.png" width=50%/>
 
-### use the menu to the left to start with the settings
+## Settings
 
 <img src="https://github.com/volker76/tuya_mqtt.net/blob/master/doc/wiki/settings.png" width=70%/>
 
@@ -40,5 +40,13 @@ The data is saved in the docker container as /app/DataDir/MQTTsettings.json
     "TuyaAPISecret": "###########",
     "TuyaAPIRegion": 3
   }
+
+.... more data here ....
+
 }
 ``` 
+## MQTT client status
+<img src="https://github.com/volker76/tuya_mqtt.net/blob/master/doc/wiki/mqttStatus.png" width=50%/>
+
+* a green connection status verifies an established link to the MQTT server
+* the **Broker:** item is the data subscribed to the item **_$SYS/broker/version_** 
