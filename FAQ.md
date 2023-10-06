@@ -10,7 +10,11 @@ Tuya devices require a permanent internet access to the cloud where the devices 
 ## What is local_tuya 
 [tuyAPI](https://maxisom.me/projects/tuyapi) is a Max Isom reverse engineered library to access TUYA devices from the local LAN, without require cloud connectivity. Still for those devices their cloud connection runs in parallel (unless the network is isolated). 
 
-**tuya_mqtt.net** uses an implementation of [tuyanet](https://github.com/ClusterM/tuyanet))
+**tuya_mqtt.net** uses an implementation of [tuyanet](https://github.com/ClusterM/tuyanet)
 
+## How to get the LocalKey for a device
+There is already plenty of documentation about getting the ID from the TUYACloud.
 
+Use [Google](https://www.google.de/search?q=tuya+localkey) or try some YT videos 
+[Local Key für Tuya Geräte super einfach bekommen + Geräteeinstellungen abrufen](https://www.youtube.com/watch?v=G00SLJsu-_I)
  
