@@ -1,7 +1,7 @@
 When opening the **'Tuya Devices'** page, the status shall show the monitoring status, the number of currently monitored devices and 
 if the cloud API has been configured.
 
-The **'Scanned Network Devices'** lists all devices, actively broadcasting in the network. With the "+" sign, the devices can be taken to the "Ad
+The **'Scanned Network Devices'** lists all devices, actively broadcasting in the network. With the "+" sign, the individual device can be taken to the "Add/Edit section" to get it continously monitored.
 
 <img src="https://github.com/volker76/tuya_mqtt.net/blob/master/doc/wiki/tuya1.png" width=70%/>
 
